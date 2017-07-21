@@ -10,7 +10,3 @@ JespXML, es un conjunto de clases hecho en java para manipular fácilmente archi
 # ¿En qué versión de JDK está desarrollado?
 JDK 6.
 
-# Ejemplo de ESCRITURA de un archivo xml
-...en construcción...
-# Ejemplo de LECTURA de un archivo xml
-...en construcción...
